@@ -235,7 +235,7 @@ importers:
         version: 1.21.4(@babel/core@8.1.4)(@glint/template@1.11.1)(supports-color@10.2.2)
       '@embroider/vite':
         specifier: 1.8.3
-        version: 1.8.3(@babel/core@8.1.4)(@embroider/core@4.6.10(@glint/template@1.11.1)(supports-color@10.2.2))(@glint/template@1.11.1)(supports-color@10.2.2)(vite@8.4.0(@types/node@22.20.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
+        version: 1.8.3(@babel/core@8.1.4)(@embroider/core@4.6.10(@glint/template@1.11.1)(supports-color@10.2.2))(@glint/template@1.11.1)(supports-color@10.2.2)(vite@8.4.1(@types/node@22.20.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))
       '@eslint/js':
         specifier: 10.0.1
         version: 10.0.1(eslint@10.16.0(jiti@2.7.0)(supports-color@10.2.2))
@@ -333,8 +333,8 @@ importers:
         specifier: 8.74.0
         version: 8.74.0(eslint@10.16.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
       vite:
-        specifier: 8.4.0
-        version: 8.4.0(@types/node@22.20.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
+        specifier: 8.4.1
+        version: 8.4.1(@types/node@22.20.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
 
 packages:
 
@@ -4982,8 +4982,8 @@ packages:
     resolution: {integrity: sha512-u4J1hr6Y+C/hit34GwL3eIcUf3wngT8TlYUjK7tk0jxydKLAq3sYvifjdTDA6U3KCKRcQCQDGf/srjxfZF3l7g==}
     engines: {node: '>=18.12.0'}
 
-  vite@8.4.0:
-    resolution: {integrity: sha512-X2nUJg+9cutlz3hzqyO6p+WTwk9H257DjwAEf9EQYUFrQbDItmetadi9gYmb+l7VDy4r3VXLUnmLTwuPmzejDw==}
+  vite@8.4.1:
+    resolution: {integrity: sha512-2bl8n3+GkKBKQQR8CZC+t+3NvjWCBNh9S0Dbfu7hr7+Jjeg71jcZk7uKF6mo8GZXjIws+Nl6jhvAfHUO320VuQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -6929,7 +6929,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@embroider/vite@1.8.3(@babel/core@8.1.4)(@embroider/core@4.6.10(@glint/template@1.11.1)(supports-color@10.2.2))(@glint/template@1.11.1)(supports-color@10.2.2)(vite@8.4.0(@types/node@22.20.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))':
+  '@embroider/vite@1.8.3(@babel/core@8.1.4)(@embroider/core@4.6.10(@glint/template@1.11.1)(supports-color@10.2.2))(@glint/template@1.11.1)(supports-color@10.2.2)(vite@8.4.1(@types/node@22.20.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))':
     dependencies:
       '@embroider/core': 4.6.10(@glint/template@1.11.1)(supports-color@10.2.2)
       '@embroider/macros': 1.21.4(@babel/core@8.1.4)(@glint/template@1.11.1)(supports-color@10.2.2)
@@ -6945,7 +6945,7 @@ snapshots:
       jsdom: 25.0.1(supports-color@10.2.2)
       send: 1.2.1(supports-color@10.2.2)
       terser: 5.51.4
-      vite: 8.4.0(@types/node@22.20.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
+      vite: 8.4.1(@types/node@22.20.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)
     optionalDependencies:
       '@babel/core': 8.1.4
     transitivePeerDependencies:
@@ -11353,7 +11353,7 @@ snapshots:
 
   verkit@0.5.0: {}
 
-  vite@8.4.0(@types/node@22.20.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0):
+  vite@8.4.1(@types/node@22.20.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
