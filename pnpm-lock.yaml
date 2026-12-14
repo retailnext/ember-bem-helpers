@@ -243,8 +243,8 @@ importers:
         specifier: 2.2.1
         version: 2.2.1
       '@glint/ember-tsc':
-        specifier: 1.14.5
-        version: 1.14.5(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3)
+        specifier: 1.14.6
+        version: 1.14.6(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3)
       '@glint/template':
         specifier: 1.11.2
         version: 1.11.2
@@ -1180,6 +1180,16 @@ packages:
 
   '@glint/ember-tsc@1.14.5':
     resolution: {integrity: sha512-e4MAHnN+sYVSFxqEuYhYgoXnqy3d/iTrED1zucVL5CnM1tVhtyjkLuLqbCIumBKyUq6at2yWIh4RjVpE8efMYQ==}
+    hasBin: true
+    peerDependencies:
+      ember-source: '>=3.28.0'
+      typescript: '>=5.6.0'
+    peerDependenciesMeta:
+      ember-source:
+        optional: true
+
+  '@glint/ember-tsc@1.14.6':
+    resolution: {integrity: sha512-q6S+1nf00YIRdDVyIi83Q7ZP70CVPLkoXryOfGnyVPdJlF5nh7GoskeWmQ6trEoh1W08bhaNk6QgdbGphy7nWQ==}
     hasBin: true
     peerDependencies:
       ember-source: '>=3.28.0'
@@ -7071,7 +7081,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@glint/ember-tsc@1.14.5(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3)':
+  '@glint/ember-tsc@1.14.6(ember-source@6.12.1(@glimmer/component@2.2.1)(rsvp@4.8.5)(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3)':
     dependencies:
       '@glimmer/syntax': 0.95.0
       '@glint/template': 1.11.2
